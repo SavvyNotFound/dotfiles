@@ -82,16 +82,16 @@ hl.bind(mainMod .. " + C", hl.dsp.exec_cmd(colorPicker))
 --> Input Remaps
 
 -- Alt + hjkl for arrow keys
-hl.bind("ALT + H", hl.dsp.send_shortcut({ mods = "", key = "left" }))
-hl.bind("ALT + J", hl.dsp.send_shortcut({ mods = "", key = "down" }))
-hl.bind("ALT + K", hl.dsp.send_shortcut({ mods = "", key = "up" }))
-hl.bind("ALT + L", hl.dsp.send_shortcut({ mods = "", key = "right" }))
+hl.bind("ALT_R + H", hl.dsp.send_shortcut({ mods = "", key = "left" }))
+hl.bind("ALT_R + J", hl.dsp.send_shortcut({ mods = "", key = "down" }))
+hl.bind("ALT_R + K", hl.dsp.send_shortcut({ mods = "", key = "up" }))
+hl.bind("ALT_R + L", hl.dsp.send_shortcut({ mods = "", key = "right" }))
 
 -- -- Shift + Alt + hjkl to send Shift + Arrow keys (for selection, etc.)
-hl.bind("ALT + SHIFT + H", hl.dsp.send_shortcut({ mods = "SHIFT", key = "left" }))
-hl.bind("ALT + SHIFT + J", hl.dsp.send_shortcut({ mods = "SHIFT", key = "down" }))
-hl.bind("ALT + SHIFT + K", hl.dsp.send_shortcut({ mods = "SHIFT", key = "up" }))
-hl.bind("ALT + SHIFT + L", hl.dsp.send_shortcut({ mods = "SHIFT", key = "right" }))
+hl.bind("ALT_R + SHIFT + H", hl.dsp.send_shortcut({ mods = "SHIFT", key = "left" }))
+hl.bind("ALT_R + SHIFT + J", hl.dsp.send_shortcut({ mods = "SHIFT", key = "down" }))
+hl.bind("ALT_R + SHIFT + K", hl.dsp.send_shortcut({ mods = "SHIFT", key = "up" }))
+hl.bind("ALT_R + SHIFT + L", hl.dsp.send_shortcut({ mods = "SHIFT", key = "right" }))
 
 -- Laptop multimedia keys for volume and LCD brightness
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd(volumeUp), { locked = true, repeating = true })
