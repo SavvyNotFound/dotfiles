@@ -1,0 +1,6 @@
+singleton Time Time.qml
+singleton Mpris Mpris.qml
+singleton Notifs Notifs.qml
+singleton Volume Volume.qml
+singleton Brightness Brightness.qml
+singleton SystemTray SystemTray.qml

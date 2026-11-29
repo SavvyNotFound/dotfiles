@@ -58,6 +58,13 @@ hl.window_rule({
 })
 
 hl.window_rule({
+    name = "Lush",
+    match = { title = "Lush Window"},
+
+    float = true
+})
+
+hl.window_rule({
     name = "Crescent",
     match = { title = "Crescent"},
 

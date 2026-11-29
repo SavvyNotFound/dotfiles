@@ -38,7 +38,7 @@ export EDITOR=nvim
 export VISUAL=nvim
 export VULKAN_SDK=/usr
 export CMAKE_BUILD_PARALLEL_LEVEL=8
-export PATH="$HOME/opt/msvc/bin/x64:$HOME/.local/bin:$PATH"
+export PATH="$HOME/opt/gf:$HOME/opt/msvc/bin/x64:$HOME/.local/bin:$PATH"
 export LFS="/mnt/lfs"
 
 # ── Aliases ───────────────────────────────────────────────────────────────────
@@ -69,9 +69,6 @@ alias ga="git add ."
 alias gc="git commit -m"
 alias gp="git push"
 alias gl="git log --oneline --graph"
-
-# extras
-alias wsk="wshowkeys -a bottom -a right -m 30 -F 'JetBrains Mono Nerd Font 22' -f '#FFFFFFff' -b '#111111cc' -t 350"
 
 # ── nvim/vim in cmdlind ───────────────────────────────────────────────────────
 # ── Why tf did I not know this before??? ──────────────────────────────────────
