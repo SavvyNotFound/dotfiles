@@ -135,6 +135,12 @@ hl.window_rule({
 })
 
 hl.window_rule({
+    name  = "Slack",
+    match = { class = "slack" },
+    workspace = "4 silent"
+})
+
+hl.window_rule({
     name  = "Spotify",
     match = { class = "spotify" },
     workspace = "5 silent"

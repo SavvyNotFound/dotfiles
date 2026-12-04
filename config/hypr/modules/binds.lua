@@ -115,7 +115,7 @@ hl.bind(mainMod .. " + SHIFT + TAB", hl.dsp.group.prev(), { description = "Previ
 -- Direct Member Selection
 for i = 1, 10 do
     local key = i % 10
-    hl.bind(mainMod .. " + CTRL + " .. key, hl.dsp.group.active({ index = i }), {
+    hl.bind(mainMod .. " + ALT_L + " .. key, hl.dsp.group.active({ index = i }), {
         description = "Select group member " .. i
     })
 end

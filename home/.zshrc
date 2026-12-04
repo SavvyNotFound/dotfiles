@@ -114,7 +114,3 @@ export PATH=$PATH:~/.spicetify
 
 # leaf completions
 source /home/savvy/.local/share/leaf/completions/_leaf
-
-# terminal-wakatime setup
-export PATH="$HOME/.wakatime:$PATH"
-eval "$(terminal-wakatime init)"
