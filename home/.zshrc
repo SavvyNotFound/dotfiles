@@ -38,7 +38,7 @@ export EDITOR=nvim
 export VISUAL=nvim
 export VULKAN_SDK=/usr
 export CMAKE_BUILD_PARALLEL_LEVEL=8
-export PATH="$HOME/opt/gf:$HOME/opt/msvc/bin/x64:$HOME/.local/bin:$PATH"
+export PATH="$HOME/opt/:$HOME/opt/gf:$HOME/opt/msvc/bin/x64:$HOME/.local/bin:$PATH"
 export LFS="/mnt/lfs"
 
 # ── Aliases ───────────────────────────────────────────────────────────────────
@@ -114,3 +114,7 @@ export PATH=$PATH:~/.spicetify
 
 # leaf completions
 source /home/savvy/.local/share/leaf/completions/_leaf
+
+# terminal-wakatime setup
+export PATH="$HOME/.wakatime:$PATH"
+eval "$(terminal-wakatime init)"

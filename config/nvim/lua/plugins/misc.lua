@@ -86,5 +86,9 @@ return {
     {
         "peterhoeg/vim-qml",
         ft = { "qml" },
+    },
+    {
+        "wakatime/vim-wakatime",
+        lazy = false
     }
 }
