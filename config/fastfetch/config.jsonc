@@ -87,6 +87,12 @@
             "format": "{size-used} / {size-total}"
         },
         {
+            "type": "disk",
+            "key": "󰋊  Disk",
+            "folders": "/mnt/hdd",
+            "format": "{size-used} / {size-total}"
+        },
+        {
             "type": "battery",
             "key": "󰁹  Battery",
             "format": "{capacity} · {status}"

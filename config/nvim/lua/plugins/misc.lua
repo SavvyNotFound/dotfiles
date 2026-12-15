@@ -89,6 +89,9 @@ return {
     },
     {
         "wakatime/vim-wakatime",
-        lazy = false
+        lazy = false,
+        config = function()
+            vim.cmd("WakaTimeStatusBarEnable")
+        end,
     }
 }
