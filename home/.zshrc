@@ -37,9 +37,10 @@ setopt SHARE_HISTORY
 export EDITOR=nvim
 export VISUAL=nvim
 export VULKAN_SDK=/usr
-export CMAKE_BUILD_PARALLEL_LEVEL=8
+export CMAKE_BUILD_PARALLEL_LEVEL=3
 export PATH="$HOME/opt/:$HOME/opt/gf:$HOME/opt/msvc/bin/x64:$HOME/.local/bin:$PATH"
 export LFS="/mnt/lfs"
+export OLLAMA_MODELS="/mnt/hdd/Ollama/models"
 
 # ── Aliases ───────────────────────────────────────────────────────────────────
 
