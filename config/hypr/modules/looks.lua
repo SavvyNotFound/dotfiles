@@ -50,7 +50,7 @@ hl.config({
     -- Window Groupbar
     group = {
         groupbar = {
-            enabled = true,
+            enabled = false,
 
             -- Typography
             font_family = "JetBrainsMono Nerd Font",

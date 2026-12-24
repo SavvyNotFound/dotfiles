@@ -53,6 +53,7 @@
             "title<.*Neovim.*>": "",
             "title<.*Nvim.*>": "",
             "vesktop": " ",
+            "class<slack> title<.*slack.*>": " ",
         },
     },
 
