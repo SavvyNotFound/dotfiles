@@ -166,6 +166,6 @@ Singleton {
     }
 
     readonly property QtObject wallpaper: QtObject {
-        readonly property string path: "/home/savvy/dots/wallpapers/Osage.jpg"
+        readonly property string path: "/home/savvy/dots/wallpapers/undefined - Imgur.png"
     }
 }

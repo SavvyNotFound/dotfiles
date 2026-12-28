@@ -100,43 +100,23 @@ return {
             })
 
             vim.lsp.config("rust_analyzer", {
+                cmd = { "rust-analyzer" },
+                filetypes = { "rust" },
                 settings = {
                     ["rust-analyzer"] = {
-                        lens = {
+                        diagnostics = {
                             enable = true,
-
-                            debug = {
-                                enable = true,
+                            styleLints = {
+                                enable = false,
                             },
-
-                            implementations = {
-                                enable = true,
-                            },
-
-                            references = {
-                                adt = {
-                                    enable = true,
-                                },
-
-                                enumVariant = {
-                                    enable = true,
-                                },
-
-                                method = {
-                                    enable = true,
-                                },
-
-                                trait = {
-                                    enable = true,
-                                },
-                            },
-
-                            run = {
-                                enable = true,
-                            },
-
-                            updateTest = {
-                                enable = true,
+                            disabled = {
+                                "unresolved-macro-call",
+                                "non_snake_case",
+                                "non_camel_case_types",
+                                "non_upper_case_globals",
+                                "unused_variables",
+                                "unused_imports",
+                                "dead_code",
                             },
                         },
                     },

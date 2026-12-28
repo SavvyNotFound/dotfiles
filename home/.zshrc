@@ -38,6 +38,7 @@ export EDITOR=nvim
 export VISUAL=nvim
 export VULKAN_SDK=/usr
 export CMAKE_BUILD_PARALLEL_LEVEL=3
+export CMAKE_GENERATOR=Ninja
 export PATH="$HOME/.cargo/bin/:$HOME/dots/scripts:$HOME/opt/:$HOME/opt/gf:$HOME/opt/msvc/bin/x64:$HOME/.local/bin:$PATH"
 export LFS="/mnt/lfs"
 export OLLAMA_MODELS="/mnt/hdd/Ollama/models"
@@ -61,7 +62,6 @@ alias vi="nvim"
 alias nano="nvim"
 alias e="exit"
 alias ff="fastfetch"
-alias cat="bat"
 alias mkprj='~/dots/scripts/mkprj.sh'
 
 # git

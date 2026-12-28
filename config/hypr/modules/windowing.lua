@@ -51,6 +51,13 @@ hl.window_rule({
 })
 
 hl.window_rule({
+    name = "Luna",
+    match = { title = "Sandbox"},
+
+    float = true
+})
+
+hl.window_rule({
     name = "Luna App",
     match = { title = "Luna Application"},
 
@@ -137,6 +144,12 @@ hl.window_rule({
 hl.window_rule({
     name  = "Slack",
     match = { class = "slack" },
+    workspace = "4 silent"
+})
+
+hl.window_rule({
+    name  = "Whatsapp",
+    match = { class = "io.github.tobagin.karere" },
     workspace = "4 silent"
 })
 
